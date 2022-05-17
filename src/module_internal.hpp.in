@@ -1,0 +1,7 @@
+#ifndef _MODULES_INTERNAL_HPP_
+#define _MODULES_INTERNAL_HPP_
+
+#include <iostream>
+const std::string INDEX_OF_REFRACTION_DIRECTORY = "@CMAKE_SOURCE_DIR@/resources/IOR/";
+
+#endif/*_MODULES_INTERNAL_HPP_*/
