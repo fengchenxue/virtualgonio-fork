@@ -1,0 +1,24 @@
+# 
+# CMake build files
+build/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+
+# Visual Studio files
+.vs/
+*.VC.db
+*.suo
+*.user
+
+# Build artifacts
+Debug/
+Release/
+x64/
+*.exe
+*.dll
+*.lib
+*.obj
+
+# The local config file we want to ignore
+scripts/python/workflow_config.py
