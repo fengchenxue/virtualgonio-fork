@@ -1,5 +1,6 @@
 #----------------------------------------------------------------------
 #-- Compile modules ---------------------------------------------------
+include_directories(${CMAKE_CURRENT_SOURCE_DIR}/../third_party)
 add_subdirectory(modules)
 
 #----------------------------------------------------------------------
@@ -16,7 +17,7 @@ target_link_libraries(virtual_gonio PRIVATE GonioLib)
 
 #- Copy embree3.dll tbb.dll to built target directory
 if(WIN32)
-    set(embree_DIR ${CMAKE_SOURCE_DIR}/third_party/embree)    
+    set(embree_DIR ${CMAKE_CURRENT_SOURCE_DIR}/../third_party/embree)
     add_custom_command(
         TARGET virtual_gonio POST_BUILD
         COMMAND ${CMAKE_COMMAND} -E copy_if_different ${embree_DIR}/bin/embree3.dll $<TARGET_FILE_DIR:virtual_gonio>

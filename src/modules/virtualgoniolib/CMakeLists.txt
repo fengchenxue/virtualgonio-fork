@@ -1,4 +1,4 @@
-cmake_minimum_required(VERSION 3.0)
+cmake_minimum_required(VERSION 3.20)
 project(lib_virtual_gonio)
 
 set(SRCS
@@ -22,7 +22,7 @@ set(SRCS
     src/Sensor/GonioSensor.cpp
 )
 
-set(embree_DIR ${CMAKE_SOURCE_DIR}/third_party/embree)
+set(embree_DIR ${CMAKE_CURRENT_SOURCE_DIR}/../../../third_party/embree)
 find_package(embree 3.0 REQUIRED)
 
 add_library(tbb SHARED IMPORTED)
